@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import SignupForm from '../../components/auth/SignupForm';
 
 export default function SignupPage() {
@@ -14,6 +15,12 @@ export default function SignupPage() {
           </div>
           <div className="rounded-[2rem] border border-white/10 bg-white/5 p-6 shadow-2xl shadow-slate-950/30 backdrop-blur-xl sm:p-8">
             <SignupForm />
+            <p className="mt-6 text-center text-sm text-slate-300">
+              Already have an account?{' '}
+              <Link href="/login" className="font-semibold text-emerald-200 underline-offset-4 hover:underline">
+                Log in
+              </Link>
+            </p>
           </div>
         </div>
       </section>

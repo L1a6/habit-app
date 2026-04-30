@@ -7,6 +7,10 @@ Mobile-first Habit Tracker Progressive Web App built with Next.js App Router, Re
 
 This app supports local sign up, login, habit creation, habit editing, habit deletion with confirmation, daily completion toggles, current streak display, reload persistence, and basic PWA installation/offline behavior.
 
+## Using The App
+
+If you land on the login screen first, that is expected for unauthenticated users. Create a new account at `/signup`, then return to `/login` only if you want to test an existing account. The splash route `/` boots the app and redirects based on whether a valid local session exists.
+
 ## Setup
 
 1. Install dependencies.
