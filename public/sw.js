@@ -1,5 +1,5 @@
 const CACHE_NAME = 'habit-tracker-shell-v1';
-const SHELL_URLS = ['/', '/login', '/signup', '/dashboard', '/manifest.json', '/favicon.ico'];
+const SHELL_URLS = ['/', '/login', '/signup', '/dashboard', '/manifest.json'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

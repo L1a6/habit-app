@@ -8,6 +8,7 @@ import { calculateCurrentStreak } from '../../lib/streaks';
 import {
   createHabitForUser,
   deleteHabitForUser,
+  getCurrentUser,
   getSession,
   getTodayIsoDate,
   getUserHabits,
@@ -29,14 +30,15 @@ export default function DashboardClient() {
 
   useEffect(() => {
     const currentSession = getSession();
+    const currentUser = getCurrentUser();
 
-    if (!currentSession) {
+    if (!currentSession || !currentUser) {
       router.replace('/login');
       return;
     }
 
     setSession(currentSession);
-    setHabits(getUserHabits(currentSession.userId));
+    setHabits(getUserHabits(currentUser.id));
   }, [router]);
 
   const currentDate = getTodayIsoDate();
